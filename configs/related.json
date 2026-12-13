@@ -1,0 +1,11 @@
+{
+  "folds": 3,
+  "history_lag": 2,
+  "checkpoints": [80, 160, 300, 500],
+  "experiments": {
+    "lambda_peers": {"model": "lambdarank", "blocks": ["tabular", "lexical", "peers"]},
+    "lambda_related": {"model": "lambdarank", "blocks": ["tabular", "lexical", "peers", "related"]},
+    "softmax_related": {"model": "catboost_softmax", "blocks": ["tabular", "lexical", "peers", "related"], "params": {"depth": 6, "l2_leaf_reg": 3}},
+    "query_rmse_related": {"model": "catboost_query_rmse", "blocks": ["tabular", "lexical", "peers", "related"], "params": {"depth": 5, "l2_leaf_reg": 8}}
+  }
+}

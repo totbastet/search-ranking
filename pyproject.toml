@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avito-search-ranking"
+version = "0.1.0"
+description = "Temporal evaluation and learning to rank for Avito Bootcamp"
+requires-python = ">=3.10"
+dependencies = [
+  "catboost==1.2.10",
+  "lightgbm==4.6.0",
+  "numpy>=1.26,<3",
+  "pandas>=2.2,<3",
+  "rapidfuzz==3.14.3",
+  "scikit-learn>=1.4,<2",
+  "snowballstemmer==3.0.1",
+]
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers>=3.4,<6", "torch>=2.2,<3"]
+dev = ["ruff==0.17.7", "matplotlib>=3.8,<4"]
+notebook = ["jupyterlab>=4,<5"]
+
+[project.scripts]
+avito-rank = "avito_rank.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+# This fragment runs in the namespace assembled by build_final.py.
+"analysis/final_cells.py" = ["F821"]

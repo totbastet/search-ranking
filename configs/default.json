@@ -1,0 +1,12 @@
+{
+  "folds": 3,
+  "history_lag": 2,
+  "checkpoints": [100, 200, 400, 700],
+  "experiments": {
+    "pointwise_tabular": {"model": "catboost_reg", "blocks": ["tabular"]},
+    "lambda_tabular": {"model": "lambdarank", "blocks": ["tabular"]},
+    "lambda_lexical": {"model": "lambdarank", "blocks": ["tabular", "lexical"]},
+    "lambda_history": {"model": "lambdarank", "blocks": ["tabular", "lexical", "history"]},
+    "yeti_history": {"model": "catboost_yeti", "blocks": ["tabular", "lexical", "history"]}
+  }
+}

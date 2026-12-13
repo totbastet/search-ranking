@@ -1,0 +1,91 @@
+{
+  "train": {
+    "rows": 3241272,
+    "searches": 95040,
+    "items": 2549855,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "search_size_quantiles": {
+      "0.0": 1.0,
+      "0.25": 34.0,
+      "0.5": 35.0,
+      "0.75": 35.0,
+      "0.95": 50.0,
+      "1.0": 100.0
+    },
+    "missing_share": {
+      "price": 0.0,
+      "item_age_days": 0.0,
+      "pctr": 0.0,
+      "user_known": 1.018118812614307e-05,
+      "user_history_present": 1.018118812614307e-05,
+      "user_views_7d": 1.018118812614307e-05,
+      "user_item_views_7d": 1.018118812614307e-05,
+      "user_logcat_views_7d": 1.018118812614307e-05,
+      "user_logcat_view_share_7d": 0.2579296029460039,
+      "user_item_hours_since_view": 0.9951759679533221,
+      "user_logcat_hours_since_view": 0.3836799256588154,
+      "user_logcat_median_view_price_7d": 0.385839571624967,
+      "price_vs_user_logcat_median_7d": 0.3923907034028616,
+      "query": 1.4191959206138824e-05,
+      "title": 5.2448544892252175e-06
+    },
+    "target_counts": {
+      "0": 3178626,
+      "1": 61078,
+      "3": 1568
+    },
+    "searches_with_action": 31292,
+    "searches_with_contact": 1383
+  },
+  "test": {
+    "rows": 979632,
+    "searches": 29368,
+    "items": 875823,
+    "days": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "search_size_quantiles": {
+      "0.0": 1.0,
+      "0.25": 30.0,
+      "0.5": 35.0,
+      "0.75": 35.0,
+      "0.95": 50.0,
+      "1.0": 100.0
+    },
+    "missing_share": {
+      "price": 0.0,
+      "item_age_days": 0.0,
+      "pctr": 0.0,
+      "user_known": 0.0,
+      "user_history_present": 0.0,
+      "user_views_7d": 0.0,
+      "user_item_views_7d": 0.0,
+      "user_logcat_views_7d": 0.0,
+      "user_logcat_view_share_7d": 0.2276252715305339,
+      "user_item_hours_since_view": 0.99653032975648,
+      "user_logcat_hours_since_view": 0.3888174334852271,
+      "user_logcat_median_view_price_7d": 0.39061198490861876,
+      "price_vs_user_logcat_median_7d": 0.3958925392392245,
+      "query": 0.0,
+      "title": 1.0207914808826172e-05
+    }
+  },
+  "overlap": {
+    "seen_item_share_test_rows": 0.11713480163979943,
+    "seen_query_share_test_rows": 0.28106778872066246
+  },
+  "train_only_columns": [
+    "target"
+  ],
+  "test_only_columns": []
+}

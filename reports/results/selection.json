@@ -1,0 +1,59 @@
+{
+  "members": {
+    "lambda_related": 0.5,
+    "lambda_peers": 0.5
+  },
+  "config": {
+    "folds": 3,
+    "history_lag": 2,
+    "checkpoints": [
+      60,
+      120,
+      220
+    ],
+    "experiments": {
+      "lambda_peers": {
+        "model": "lambdarank",
+        "blocks": [
+          "tabular",
+          "lexical",
+          "peers"
+        ]
+      },
+      "lambda_related": {
+        "model": "lambdarank",
+        "blocks": [
+          "tabular",
+          "lexical",
+          "peers",
+          "related"
+        ]
+      },
+      "lambda_expected": {
+        "model": "lambdarank",
+        "blocks": [
+          "tabular",
+          "lexical",
+          "peers",
+          "related",
+          "expected"
+        ]
+      }
+    }
+  },
+  "iterations": {
+    "lambda_peers": 120,
+    "lambda_related": 60,
+    "lambda_expected": 90
+  },
+  "development_ndcg10": 0.312356110439248,
+  "holdout_ndcg10": 0.33485771681573223,
+  "holdout_pctr_ndcg10": 0.26356361649932203,
+  "holdout_delta_ci95": [
+    0.06415117520776707,
+    0.0778645341763577
+  ],
+  "holdout_days": [
+    4
+  ]
+}

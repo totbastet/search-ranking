@@ -1,0 +1,29 @@
+{
+  "model": "wide",
+  "trees": 80,
+  "config": {
+    "checkpoints": [
+      40,
+      80,
+      120,
+      180
+    ],
+    "models": {
+      "compact": {
+        "num_leaves": 23,
+        "min_data_in_leaf": 250,
+        "learning_rate": 0.1,
+        "lambda_l2": 3.0,
+        "feature_fraction": 0.88
+      },
+      "wide": {
+        "num_leaves": 45,
+        "min_data_in_leaf": 150,
+        "learning_rate": 0.08,
+        "lambda_l2": 5.0,
+        "feature_fraction": 0.85,
+        "seed": 73
+      }
+    }
+  }
+}

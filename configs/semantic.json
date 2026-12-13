@@ -1,0 +1,11 @@
+{
+  "folds": 3,
+  "history_lag": 2,
+  "checkpoints": [100, 200, 400, 700],
+  "semantics": {"model": "intfloat/multilingual-e5-small", "batch_size": 64, "device": "auto"},
+  "experiments": {
+    "lambda_history": {"model": "lambdarank", "blocks": ["tabular", "lexical", "history"]},
+    "lambda_e5": {"model": "lambdarank", "blocks": ["tabular", "lexical", "history", "semantic"]},
+    "yeti_e5": {"model": "catboost_yeti", "blocks": ["tabular", "lexical", "history", "semantic"]}
+  }
+}
